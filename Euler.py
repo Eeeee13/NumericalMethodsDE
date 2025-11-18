@@ -25,25 +25,3 @@ def euler_method(f, y0, t0, t_end, h):
     
     return t, y
 
-# Определяем функцию правой части
-def f(t, y):
-    return 6*t - 10*y
-
-# Задаем параметры
-t0 = 1
-y0 = 2
-t_end = 5
-h = 0.01
-
-# Вызываем метод Эйлера
-t, y = euler_method(f, y0, t0, t_end, h)
-
-# Визуализируем результат
-import matplotlib.pyplot as plt
-
-plt.plot(t, y, 'o-', label='Метод Эйлера')
-plt.xlabel('t')
-plt.ylabel('y(t)')
-plt.grid(True)
-plt.legend()
-plt.show()
